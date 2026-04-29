@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="B3FixSimPoc.Core/B3FixSimPoc.Core.csproj" />
+  <Project Path="B3FixSimPoc.FixClient/B3FixSimPoc.FixClient.csproj" />
+  <Project Path="B3FixSimPoc.Server/B3FixSimPoc.Server.csproj" />
+</Solution>

@@ -1,0 +1,27 @@
+syntax = "proto3";
+
+option csharp_namespace = "B3FixSimPoc.Server.Protos";
+
+package ordersim;
+
+service OrderSimulator {
+  rpc SendOrder (OrderRequest) returns (OrderReply);
+}
+
+message OrderRequest {
+  string cl_ord_id = 1;
+  string symbol = 2;
+  double quantity = 3;
+  double price = 4;
+  string side = 5;        // BUY/SELL
+  string ord_type = 6;    // LIMIT/MARKET
+  bool auto_fill = 7;
+}
+
+message OrderReply {
+  bool accepted = 1;
+  string cl_ord_id = 2;
+  string order_id = 3;
+  string status = 4;
+  string detail = 5;
+}
